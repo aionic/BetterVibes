@@ -1,0 +1,8 @@
+name: azure-infrastructure-template
+metadata:
+  template: azure-infrastructure-template@0.0.1-beta
+workflows:
+  up:
+    - azd: provision
+    - azd: deploy
+services: {}
